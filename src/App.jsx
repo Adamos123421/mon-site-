@@ -15,8 +15,8 @@ export default function App() {
       <main>
         <Hero />
         <Offers />
-        <Works id="processus" title="Processus métier que j'automatise" works={WORKS.filter(w => w.group === 'processus')} />
         <Works id="travaux" title="Réalisations" works={WORKS.filter(w => w.group === 'travaux')} themes={THEMES} />
+        <Works id="processus" title="Processus métier que j'automatise" works={WORKS.filter(w => w.group === 'processus')} />
         <Parcours />
         <Contact />
       </main>
