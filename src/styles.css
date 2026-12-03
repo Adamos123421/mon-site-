@@ -102,6 +102,9 @@ html.theming, html.theming * { transition: background-color 260ms ease, border-c
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+/* No sideways sliding on phones: clip (unlike hidden) keeps the sticky header working */
+html, body { overflow-x: clip; overscroll-behavior-x: none; }
+body { touch-action: pan-y pinch-zoom; }
 body {
   margin: 0;
   background: var(--bg);
@@ -125,15 +128,18 @@ html { scrollbar-color: var(--line-strong) var(--bg); }
 /* Header */
 .top {
   position: sticky; top: 0; z-index: 10;
-  display: flex; justify-content: space-between; align-items: center;
-  padding: 14px clamp(18px, 5vw, 56px);
+  display: flex; justify-content: space-between; align-items: center; gap: 14px;
+  padding: 14px clamp(16px, 5vw, 56px);
   padding-top: max(14px, env(safe-area-inset-top));
   background: color-mix(in srgb, var(--bg) 86%, transparent);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--line);
 }
-.brand { font-weight: 600; text-decoration: none; letter-spacing: -0.01em; }
+/* AD monogram in parallel strokes, ink colored: black on light, white on dark */
+.brand { display: block; flex: none; color: var(--ink); line-height: 0; transition: color 200ms ease; }
+.brand svg { display: block; width: 40px; height: 34px; }
+@media (hover: hover) and (pointer: fine) { .brand:hover { color: var(--accent); } }
 .top nav { display: flex; gap: clamp(14px, 3vw, 28px); }
 .top nav a { text-decoration: none; color: var(--muted); font-size: 15px; transition: color 160ms ease; }
 @media (hover: hover) and (pointer: fine) { .top nav a:hover { color: var(--ink); } }
@@ -632,12 +638,17 @@ footer { text-align: center; color: var(--muted); font-size: var(--fs-ui); paddi
   html:not(.force-motion) .link::after, html:not(.force-motion) .dag i::after { transition: opacity 300ms ease; }
 }
 
-/* Small phones: the brand stays on one line and "Offres" gives way */
-.brand { white-space: nowrap; }
+/* Small phones: tighter menu, the monogram leaves room for every link */
 @media (max-width: 420px) {
-  .top nav .nav-offre { display: none; }
+  .top { gap: 10px; }
   .top nav, .top-right { gap: 12px; }
+  .top nav a { font-size: 14px; }
+  .brand svg { width: 34px; height: 29px; }
   .theme { width: 32px; height: 32px; }
+}
+@media (max-width: 380px) {
+  .top nav, .top-right { gap: 8px; }
+  .top nav a { font-size: 13px; }
 }
 
 /* Chat with the assistant */
