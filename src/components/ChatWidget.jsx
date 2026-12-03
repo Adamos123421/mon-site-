@@ -46,11 +46,16 @@ export default function ChatWidget() {
       root.setProperty('--vv-h', `${vv.height}px`);
       root.setProperty('--kb', `${Math.max(0, innerHeight - vv.height - vv.offsetTop)}px`);
     };
+    // When the keyboard opens the panel shrinks: keep the latest message in view.
+    const onResize = () => {
+      fit();
+      requestAnimationFrame(() => { const l = log.current; if (l) l.scrollTop = l.scrollHeight; });
+    };
     fit();
-    vv.addEventListener('resize', fit);
+    vv.addEventListener('resize', onResize);
     vv.addEventListener('scroll', fit);
     return () => {
-      vv.removeEventListener('resize', fit);
+      vv.removeEventListener('resize', onResize);
       vv.removeEventListener('scroll', fit);
       root.removeProperty('--vv-h');
       root.removeProperty('--kb');
