@@ -4,6 +4,7 @@ import Offers from './components/Offers.jsx';
 import Works from './components/Works.jsx';
 import Parcours from './components/Parcours.jsx';
 import Contact from './components/Contact.jsx';
+import ChatWidget from './components/ChatWidget.jsx';
 import { THEMES, WORKS } from './data/content.js';
 
 export default function App() {
@@ -20,6 +21,7 @@ export default function App() {
         <Contact />
       </main>
       <footer>Adam Sirri · 2026</footer>
+      <ChatWidget />
     </>
   );
 }
