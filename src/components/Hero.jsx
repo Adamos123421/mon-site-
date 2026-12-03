@@ -64,7 +64,7 @@ export default function Hero() {
     <section className="hero" id="accueil">
       <div className="hero-text">
         <h1 className="h-in" style={{ '--i': 0 }}>Je vous aide à équiper votre entreprise avec l'IA pour automatiser vos tâches.</h1>
-        <p className="lede h-in" style={{ '--i': 1 }}>Un ERP Odoo pensé pour vos métiers, des agents branchés sur vos outils, une IA qui lit vos mails et vos réclamations, et des pipelines de données comme ceux qui chargent 48 millions de lignes par jour chez Crédit Agricole.</p>
+        <p className="lede h-in" style={{ '--i': 1 }}>Des agents branchés sur vos outils, une IA qui lit vos mails et vos réclamations, des pipelines de données comme ceux qui chargent 48 millions de lignes par jour chez Crédit Agricole, et un ERP Odoo pensé pour vos métiers.</p>
         <div className="cta h-in" style={{ '--i': 2 }}>
           <a className="btn" href={`mailto:${EMAIL}`}>Parler de votre projet</a>
           <a className="btn ghost" href="#travaux">Voir les réalisations</a>

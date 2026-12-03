@@ -4,20 +4,20 @@ export const EMAIL = 'adamsirri45@gmail.com';
 
 export const OFFERS = [
   { to: 'w-mail', title: 'Vos mails et réclamations lus, résumés et réunis', text: "L'IA classe chaque mail, le résume, explique ce que le client attend et remplit un seul tableau de bord.", link: 'Processus mails et réclamations' },
-  { to: 'w-odoo', title: 'Un ERP architecturé selon vos besoins métier', text: "J'analyse vos métiers, je choisis et configure les modules Odoo qu'il vous faut, puis je les relie entre eux et à l'IA.", link: 'ERP Odoo' },
   { to: 'w-immo', title: 'Des agents branchés sur vos outils', text: "Vos équipes leur confient une tâche depuis WhatsApp, et l'agent l'exécute dans votre CRM.", link: 'Agents pour agences immobilières' },
   { to: 'w-hcp', title: 'Des assistants qui répondent à partir de vos documents', text: 'Statistiques, catalogue, qualité des données : la réponse vient de vos sources, calcul compris.', link: "Assistant sur les statistiques de l'HCP" },
   { to: 'w-osint', title: 'Des recherches en sources ouvertes, recoupées', text: "L'IA cherche dans les sources publiques, recoupe chaque fait et le cite, en respectant la vie privée.", link: "Outil d'OSINT pour journalistes" },
-  { to: 'w-ca', title: 'Des pipelines et des tableaux de bord fiables', text: 'Vos données arrivent chaque jour, contrôlées, avec une alerte quand un volume baisse.', link: 'Assistant qualité des données, Crédit Agricole' }
+  { to: 'w-ca', title: 'Des pipelines et des tableaux de bord fiables', text: 'Vos données arrivent chaque jour, contrôlées, avec une alerte quand un volume baisse.', link: 'Assistant qualité des données, Crédit Agricole' },
+  { to: 'w-odoo', title: 'Un ERP architecturé selon vos besoins métier', text: "J'analyse vos métiers, je choisis et configure les modules Odoo qu'il vous faut, puis je les relie entre eux et à l'IA.", link: 'ERP Odoo' }
 ];
 
 export const CONSOLE = [
   ['09:41', 'Mail', 'Réclamation résumée et ajoutée au tableau de bord'],
-  ['09:41', 'Odoo', 'Opportunité Hôtel Atlas créée, devis préparé'],
   ['09:42', 'WhatsApp', "Fiche de l'appartement 308 Hills envoyée à l'agent"],
   ['09:43', 'Alerte', 'Domaine B sous son propre historique', true],
   ['09:44', 'HCP', 'Taux de chômage à Fès calculé'],
-  ['09:45', 'Boutique', 'Théière en argent proposée au client']
+  ['09:45', 'Boutique', 'Théière en argent proposée au client'],
+  ['09:46', 'Odoo', 'Opportunité Hôtel Atlas créée, devis préparé']
 ];
 
 /* group: "processus" = offers shown as business processes, "travaux" = past work. */
