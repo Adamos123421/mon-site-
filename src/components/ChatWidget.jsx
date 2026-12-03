@@ -36,6 +36,27 @@ export default function ChatWidget() {
   useEffect(() => { if (open) input.current?.focus(); }, [open]);
   useEffect(() => { log.current?.scrollTo({ top: log.current.scrollHeight, behavior: 'smooth' }); }, [messages, busy, open]);
 
+  // On phones the keyboard covers the page without resizing it (Chrome Android, Safari):
+  // follow the visible part of the screen so the input stays above the keyboard.
+  useEffect(() => {
+    const vv = window.visualViewport;
+    const root = document.documentElement.style;
+    if (!open || !vv) return;
+    const fit = () => {
+      root.setProperty('--vv-h', `${vv.height}px`);
+      root.setProperty('--kb', `${Math.max(0, innerHeight - vv.height - vv.offsetTop)}px`);
+    };
+    fit();
+    vv.addEventListener('resize', fit);
+    vv.addEventListener('scroll', fit);
+    return () => {
+      vv.removeEventListener('resize', fit);
+      vv.removeEventListener('scroll', fit);
+      root.removeProperty('--vv-h');
+      root.removeProperty('--kb');
+    };
+  }, [open]);
+
   useEffect(() => {
     if (!open) return;
     const onKey = e => { if (e.key === 'Escape') { setOpen(false); toggle.current?.focus(); } };

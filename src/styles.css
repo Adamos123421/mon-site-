@@ -641,7 +641,7 @@ footer { text-align: center; color: var(--muted); font-size: var(--fs-ui); paddi
 }
 
 /* Chat with the assistant */
-.chatw { position: fixed; right: clamp(14px, 3vw, 28px); bottom: max(14px, env(safe-area-inset-bottom)); z-index: 30; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+.chatw { position: fixed; right: clamp(14px, 3vw, 28px); bottom: calc(var(--kb, 0px) + max(14px, env(safe-area-inset-bottom))); z-index: 30; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
 .chat-toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 18px 0 15px; border: 0; border-radius: 999px; cursor: pointer;
   background: var(--leaf); color: var(--leaf-ink); font: inherit; font-weight: 600; font-size: 15px;
   box-shadow: inset 0 0 0 1px oklch(0.76 0.09 150), 0 10px 30px -12px rgba(10, 30, 20, 0.45);
@@ -650,7 +650,7 @@ footer { text-align: center; color: var(--muted); font-size: var(--fs-ui); paddi
 .chat-toggle svg, .chat-tool svg, .chat-send svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 @media (hover: hover) and (pointer: fine) { .chat-toggle:hover { background: var(--leaf-hover); } }
 
-.chat-panel { width: min(380px, calc(100vw - 28px)); height: min(560px, calc(100dvh - 110px)); display: flex; flex-direction: column;
+.chat-panel { width: min(380px, calc(100vw - 28px)); height: min(560px, calc(var(--vv-h, 100dvh) - 110px)); display: flex; flex-direction: column;
   background: var(--paper); border: 1px solid var(--line); border-radius: 18px; overflow: hidden;
   box-shadow: 0 24px 60px -24px rgba(15, 16, 30, 0.45); transform-origin: bottom right; animation: chat-in 260ms var(--ease-out); }
 @keyframes chat-in { from { opacity: 0; transform: translateY(8px) scale(0.97); } }
@@ -685,7 +685,7 @@ footer { text-align: center; color: var(--muted); font-size: var(--fs-ui); paddi
 .chat-foot { margin: 0; padding: 0 12px 10px; font-size: 11.5px; color: var(--muted); text-align: center; }
 
 @media (max-width: 520px) {
-  .chat-panel { width: calc(100vw - 20px); height: calc(100dvh - 96px); }
+  .chat-panel { width: calc(100vw - 20px); height: calc(var(--vv-h, 100dvh) - 96px); }
   .chatw { right: 10px; }
   .chat-toggle span { display: none; }
   .chat-toggle { width: 50px; padding: 0; justify-content: center; }
