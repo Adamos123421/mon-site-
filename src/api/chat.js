@@ -1,7 +1,8 @@
 /* Client of the backend (adamsirri-api).
-   In dev, /api is forwarded to the local backend by Vite (vite.config.js).
-   In production, set VITE_API_URL to the backend's address, e.g. https://api.mon-site.com */
-const BASE = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+   In dev, /api is forwarded to the backend by Vite (vite.config.js).
+   In production, the site calls the backend on Fly.io directly. VITE_API_URL overrides it. */
+const PROD_API = 'https://backend-de-mon-site.fly.dev';
+const BASE = (import.meta.env.VITE_API_URL || (import.meta.env.PROD ? PROD_API : '')).replace(/\/$/, '');
 
 export class ChatError extends Error {
   constructor(message, { status, closed = false, resetAt = null } = {}) {
