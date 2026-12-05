@@ -1,6 +1,6 @@
 /* All the text of the site. Change a sentence here and every place that shows it follows. */
 
-export const EMAIL = 'adamsirri45@gmail.com';
+export const EMAIL = 'contact@adamsirri.com';
 
 export const OFFERS = [
   { to: 'w-immo', title: 'Des agents branchés sur vos outils', text: "Vos équipes leur confient une tâche depuis WhatsApp, et l'agent l'exécute dans votre CRM.", link: 'Agents pour agences immobilières' },
