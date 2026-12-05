@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { ChatError, forgetConversation, sendMessage } from '../api/chat.js';
+import { EMAIL } from '../data/content.js';
 
 const SUGGESTIONS = [
   "Quels projets d'IA Adam a-t-il réalisés ?",
@@ -142,7 +143,7 @@ export default function ChatWidget() {
             </button>
           </form>
           <p className="chat-foot">
-            {closed ? 'Pour aller plus loin, écrivez à Adam : adamsirri45@gmail.com'
+            {closed ? `Pour aller plus loin, écrivez à Adam : ${EMAIL}`
               : questionsLeft !== null && questionsLeft <= 5 ? `Encore environ ${questionsLeft} question${questionsLeft > 1 ? 's' : ''} aujourd'hui`
               : "L'IA peut se tromper : vérifiez auprès d'Adam."}
           </p>
