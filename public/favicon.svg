@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- AD in three parallel strokes, same drawing as the header logo, white on a dark tile -->
+  <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48">
+    <g fill="none" stroke-linejoin="miter" transform="translate(6 8.7) scale(0.9)">
+      <path d="M3 30V4H17V30M3 17H17" stroke="#fff" stroke-width="6.2"/>
+      <path d="M23 30V4H31Q37 4 37 10V24Q37 30 31 30Z" stroke="#fff" stroke-width="6.2"/>
+      <path d="M3 30V4H17V30M3 17H17" stroke="#000" stroke-width="3.6"/>
+      <path d="M23 30V4H31Q37 4 37 10V24Q37 30 31 30Z" stroke="#000" stroke-width="3.6"/>
+      <path d="M3 30V4H17V30M3 17H17" stroke="#fff" stroke-width="1.2"/>
+      <path d="M23 30V4H31Q37 4 37 10V24Q37 30 31 30Z" stroke="#fff" stroke-width="1.2"/>
+    </g>
+  </mask>
+  <rect width="48" height="48" rx="10" fill="#16171c"/>
+  <rect width="48" height="48" fill="#f2f2f2" mask="url(#m)"/>
+</svg>
