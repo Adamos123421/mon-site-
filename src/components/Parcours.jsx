@@ -18,7 +18,10 @@ export default function Parcours() {
       <div className="engage">
         <div className="e-text">
           {ENGAGEMENTS.map(e => (
-            <div key={e.title}><h3>{e.title}</h3><p>{e.text}</p></div>
+            <div key={e.title}>
+              <h3>{e.title}</h3><p>{e.text}</p>
+              {e.photo && <img className="e-photo" src={e.photo.src} alt={e.photo.alt} width={e.photo.w} height={e.photo.h} loading="lazy" decoding="async" />}
+            </div>
           ))}
         </div>
         <Demo {...ATTN_DEMO} />
