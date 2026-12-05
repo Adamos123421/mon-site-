@@ -303,7 +303,8 @@ export const TIMELINE = [
 ];
 
 export const ENGAGEMENTS = [
-  { title: "Ateliers sur l'IA à Sofia (OIF)", text: "J'ai animé des ateliers pour des lycéens sur le fonctionnement de l'IA, des concepts de base jusqu'au mécanisme des têtes d'attention." },
+  { title: "Ateliers sur l'IA à Sofia (OIF)", text: "J'ai animé des ateliers pour des lycéens sur le fonctionnement de l'IA, des concepts de base jusqu'au mécanisme des têtes d'attention.",
+    photo: { src: '/sofia-atelier.jpg', alt: "Photo de groupe avec les lycéens de l'atelier sur l'IA, dans leur salle de classe à Sofia", w: 1200, h: 675 } },
   { title: "Assemblée des Jeunes pour l'Enfance (UNICEF Maroc)", text: "À l'UM6P, les jeunes participants ont proposé à l'État de nouvelles mesures innovantes pour la protection de l'enfance." }
 ];
 

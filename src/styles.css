@@ -510,6 +510,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 clamp(18px, 5vw, 56px); }
 .engage { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
 .e-text h3 { font-size: var(--fs-h3); margin: 0 0 6px; }
 .e-text p { color: var(--ink-2); margin: 0 0 22px; font-size: var(--fs-body); }
+.e-photo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); margin: -8px 0 26px; }
 
 /* Attention */
 .d-attn { min-height: 260px; display: flex; flex-direction: column; justify-content: flex-end; }
