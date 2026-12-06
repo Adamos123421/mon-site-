@@ -153,7 +153,7 @@ export default function ChatWidget() {
       <button ref={toggle} type="button" className="chat-toggle" aria-expanded={open} aria-label={open ? "Fermer l'assistant" : "Poser une question sur Adam"} onClick={() => setOpen(o => !o)}>
         {open
           ? <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" /></svg>
-          : <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 4.5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v4.5a2 2 0 0 1-2 2H7l-3 2.5V11h.5" /></svg>}
+          : <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 4.2V2.4M3 6.7a2.5 2.5 0 0 1 2.5-2.5h5a2.5 2.5 0 0 1 2.5 2.5v4a2.5 2.5 0 0 1-2.5 2.5h-5A2.5 2.5 0 0 1 3 10.7zM6.2 8.2v.5M9.8 8.2v.5M6.6 10.8h2.8M1.2 7.6v2.2M14.8 7.6v2.2" /><circle cx="8" cy="1.7" r=".7" /></svg>}
         <span>{open ? 'Fermer' : 'Questions sur Adam'}</span>
       </button>
     </div>
