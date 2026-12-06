@@ -189,7 +189,7 @@ export const WORKS = [
     "demo": {
       "name": "osint",
       "className": "d-osint",
-      "label": "Démonstration : pour une personne fictive, l'outil lance des recherches dans Pappers, Légifrance et des PDF publics, écarte un annuaire de données personnelles, puis le graphe du parcours se construit avec des liens confirmés, à source unique ou contradictoires.",
+      "label": "Démonstration : pour une personne fictive, l'outil lance des recherches dans Pappers, Légifrance et des PDF publics, puis le graphe du parcours se construit avec des liens confirmés, à source unique ou contradictoires.",
       "ex": "Exemple · personne fictive"
     }
   },

@@ -564,9 +564,6 @@ footer { text-align: center; color: var(--muted); font-size: var(--fs-ui); paddi
 .queries code { display: block; font-family: var(--mono); font-size: var(--fs-micro); color: var(--ink); overflow-wrap: anywhere; }
 .queries span { display: block; font-size: var(--fs-micro); color: var(--muted); opacity: 0; transition: opacity 250ms ease; }
 .queries li.done span { opacity: 1; }
-.queries li.blk code { text-decoration: line-through; color: var(--muted); }
-.queries li.blk.done { border-color: var(--red-line); }
-.queries li.blk span { color: var(--red); }
 .os-graph { width: 100%; height: auto; overflow: visible; }
 .edge { stroke-width: 2; opacity: 0; transition: opacity 400ms var(--ease-out); }
 .edge.on { opacity: 1; }
