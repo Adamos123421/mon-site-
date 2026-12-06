@@ -381,14 +381,12 @@ export const DEMOS = {
       { q: 'site:pappers.fr "Léa Moreau"', r: '3 résultats', n: ['n1', 'e1'] },
       { q: 'site:legifrance.gouv.fr "Léa Moreau"', r: '1 résultat', n: ['n5', 'e5'] },
       { q: '"Léa Moreau" filetype:pdf', r: '7 résultats', n: ['n2', 'e2'] },
-      { q: 'pagesjaunes.fr', r: 'bloqué : données personnelles', block: true },
       { q: '"Léa Moreau" tribune Atelier Nord', r: '9 résultats', n: ['n3', 'e3', 'n4', 'e4'] }
     ],
     reset(s) {
       const ol = s.$('queries'); ol.innerHTML = '';
       this.items = this.data.map(d => {
         const li = document.createElement('li');
-        if (d.block) li.className = 'blk';
         li.innerHTML = '<code></code><span></span>';
         li.querySelector('code').textContent = d.q;
         li.querySelector('span').textContent = d.r;
