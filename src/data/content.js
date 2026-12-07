@@ -299,7 +299,8 @@ export const TIMELINE = [
   { when: '2025', who: 'Eval-Lab et Sciences Po Paris', what: 'étude sur les jeunes et les médias', text: "Enquêtes téléphoniques auprès d'étudiants, puis traitement des réponses sous Excel : moyenne, réponses dominantes et écart-type." },
   { when: '2024 à 2026', who: 'Ingénieur IA freelance', text: "Agents IA connectés au CRM d'agences immobilières, agents commerciaux avec base de connaissances, sites web en Node.js et Spring Boot." },
   { when: '2024', who: 'Good Apps', what: 'stage en startup', text: 'Site vendeur en React.js et Spring Boot avec un agent IA qui agit sur le site.' },
-  { when: 'Formation', who: 'INSEA', text: "Grande école d'ingénieurs réputée pour son enseignement de la statistique." }
+  { when: 'Formation', who: 'INSEA', text: "Grande école d'ingénieurs réputée pour son enseignement de la statistique." },
+  { when: 'Expérience', who: 'Deloitte', what: 'ERP', text: 'Missions sur des projets ERP.' }
 ];
 
 export const ENGAGEMENTS = [
